@@ -1,11 +1,11 @@
 # Implementation Plan
 
-- [ ] 1. Establish workflow model and state management (Covers R1, R4)
+- [✅] 1. Establish workflow model and state management (Covers R1, R4)
   - Define `WorkflowModel`, `NodeModel`, `EdgeModel`, actions, and undo/redo stack
   - Implement reducers/selectors with grid snapping support
   - Definition of Done: Store implemented; unit tests green; API documented in README; lint clean
   - Tests Required: Unit tests for add/move/remove; undo/redo; selectors
-  - Code Review: Peer review on state shape, immutability, and scalability
+  - Completed: Frontend store with Zustand (`src/store/workflowStore.ts`), types (`src/types/workflow.ts`), Vitest suite passing (4 tests)
 
 - [ ] 2. Implement canvas viewport interactions (Covers R2)
   - Pan/zoom with bounds; fit-to-view; throttled scroll/zoom

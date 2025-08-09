@@ -141,3 +141,6 @@ prisma/migrations/dev.db*
 # Cursor specific
 .cursor/
 .ai-rules/ 
+
+# VENV backend API
+backend/.venv/
