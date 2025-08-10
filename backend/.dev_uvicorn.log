@@ -1,0 +1,114 @@
+INFO:     Will watch for changes in these directories: ['/Users/supermanh/Documents/Repos/mcp-saas-platform/backend']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [38934] using StatReload
+INFO:     Started server process [39002]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [39002]
+INFO:     Stopping reloader process [38934]
+und
+INFO:     127.0.0.1:64345 - "GET /api/v1/mcp/components HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:64346 - "GET /api/v1/mcp/components HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:64365 - "GET /api/v1/mcp/components HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:64366 - "GET /api/v1/mcp/components HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:64372 - "GET /api/v1/mcp/components HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:64375 - "GET /api/v1/mcp/components HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:65108 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65123 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65289 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65315 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65315 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49308 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49323 - "GET /api/v1/mcp/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49506 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49819 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49820 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49852 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50339 - "GET /api/v1/workflows/draft HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50366 - "GET /api/v1/workflows/draft/export HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50485 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50554 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50555 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50694 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50710 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50711 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50724 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50725 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50736 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50763 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50769 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50938 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50951 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50975 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50977 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50992 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51042 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51057 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51579 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51580 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51662 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51664 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51818 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51955 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51977 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52437 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52438 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52445 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52875 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52876 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52892 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52893 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53153 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53188 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53189 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53487 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53496 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53518 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53527 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53654 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53655 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53661 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53663 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53693 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53694 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53732 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53733 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53749 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53772 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53777 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53779 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53832 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53834 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53835 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53907 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53909 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53936 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53938 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54662 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54663 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54715 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54716 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55140 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55141 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55177 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55178 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55179 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55180 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55181 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55182 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55451 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55452 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55453 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55454 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55455 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55456 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55669 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55671 - "GET /api/v1/mcp/components HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [37408]
+INFO:     Stopping reloader process [37338]

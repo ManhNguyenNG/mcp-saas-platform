@@ -209,24 +209,25 @@ backend/
 - Real-time connection validation
 - Workflow save/load
 
-# Feature 2: MCP Server Management + Chat Test Console
+# Feature 2: MCP Server Management 
 - Dynamic connection to MCP servers
 - Server capability auto-discovery
 - Adaptive configuration UI
 - Connectivity tests
-- Built-in MCP Chat Console to test connected servers:
-  - Send messages, call tools, and stream responses
-  - Per-server and per-session history
-  - Message inspector (raw JSON, tool calls, errors)
-  - Token-level streaming (SSE/WebSocket) with incremental rendering
-  - Abort/stop controls and backpressure-safe buffering
 
-# Feature 3: Basic Monitoring
+# Feature 3: Built-in MCP Chat Console to test connected servers
+- Send messages, call tools, and stream responses
+- Per-server and per-session history
+- Message inspector (raw JSON, tool calls, errors)
+- Token-level streaming (SSE/WebSocket) with incremental rendering
+- Abort/stop controls and backpressure-safe buffering
+
+# Feature 4: Basic Monitoring
 - Real-time dashboard for workflows
 - Basic metrics (latency, errors, throughput)
 - Centralized logs for MCP operations
 
-# Feature 4: Prebuilt MCP Connectors (for validation)
+# Feature 5: Prebuilt MCP Connectors (for validation)
 - GitHub MCP Server ([https://github.com/github/github-mcp-server](https://github.com/github/github-mcp-server))
   - Supports repos, issues, pull requests, code search, actions
   - Quickstart via token + toolsets (e.g., TOOLSETS=all or repos,issues,...)

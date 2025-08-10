@@ -17,8 +17,9 @@ Each feature has its own subdirectory with standardized documentation:
 - [1.2-backend-mcp-component-integration-palette](./1.2-backend-mcp-component-integration-palette/) — MCP Component Palette Backend
 - [1.3-real-time-mcp-server-connection-validation](./1.3-real-time-mcp-server-connection-validation/) — Real-time Connection Validation
 - [1.4-workflow-validation-load](./1.4-workflow-validation-load/) — Workflow Validation & Save/Load
-
-## Feature Development Process
+- [1.5-workflow-builder-ui](./1.5-workflow-builder-ui/) — Workflow Builder UI
+ 
+ ## Feature Development Process
 
 ### 1. Planning Phase (Planner Mode)
 - Create feature directory
